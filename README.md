@@ -1,8 +1,6 @@
 # 🚂 Freightrail Demo
 
 > AI-first rail freight quoting engine & shipment tracking dashboard.  
-> Built for the Freightrail Founding Engineer interview — March 2026.
-
 ---
 
 ## What it does
