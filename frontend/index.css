@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0a0f1e;
+  --color-navy-900: #0d1b2a;
+  --color-navy-800: #1a2744;
+  --color-navy-700: #243558;
+  --color-navy-600: #2e4370;
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+}
+
+body {
+  background-color: #0d1b2a;
+  color: #f0f4f8;
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.leaflet-container {
+  background: #1a2744 !important;
+}
